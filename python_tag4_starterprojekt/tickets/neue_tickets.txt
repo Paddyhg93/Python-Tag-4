@@ -1,0 +1,6 @@
+Name: Test Ticket
+Abteilung: Sales
+Problem: Drucker druckt nicht
+Priorität: Schlimm 7
+Status: offen
+
